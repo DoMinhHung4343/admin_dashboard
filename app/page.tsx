@@ -1,12 +1,5 @@
-'use client';
-import { useEffect } from 'react';
-import { useRouter } from 'next/navigation';
+import Portfolio from '@/components/portfolio'
 
-export default function Root() {
-  const router = useRouter();
-  useEffect(() => {
-    const t = localStorage.getItem('access_token');
-    router.replace(t ? '/dashboard' : '/login');
-  }, [router]);
-  return null;
+export default function Page() {
+  return <Portfolio />
 }
